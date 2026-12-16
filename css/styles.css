@@ -1,0 +1,29 @@
+:root{
+    --fondo: #14121a;
+    --texto: #ece9f1;
+    --acento: #3cff00;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--fondo);
+  color: var(--texto);
+  font-family: system-ui, sans-serif;
+  line-height: 1.6;
+}
+
+header,
+main,
+footer {
+  max-width: 60rem;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+a {
+  color: var(--acento);
+}
