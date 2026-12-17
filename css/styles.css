@@ -150,3 +150,22 @@ header nav a[aria-current="page"] {
     scroll-behavior: smooth;
   }
 }
+
+.visor {
+  max-width: 90vw;
+  border: 2px solid var(--acento);
+  border-radius: 0.5rem;
+  background: var(--fondo);
+  color: var(--texto);
+}
+
+.visor img {
+  display: block;
+  max-width: 100%;
+  max-height: 75vh;
+  margin-top: 0.5rem;
+}
+
+.visor::backdrop {
+  background: rgb(0 0 0 / 0.8);
+}

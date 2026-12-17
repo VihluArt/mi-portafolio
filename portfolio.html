@@ -23,7 +23,7 @@
 
         <nav class="enlaces" aria-label="Categorías del portafolio">
             <a href="#ilustrations">Ilustración</a>
-            <a href="#Comics">Comics</a>
+            <a href="#comics">Comics</a>
             <a href="#animations">Animación</a>
             <a href="#series">Series</a>
             <a href="#videogames">Videojuegos</a>
@@ -33,11 +33,20 @@
             <h3>Ilustración</h3>
             <p>Dibujos y piezas ilustradas.</p>
             <ul class="galeria">
-                <li><img src="assets/img/ilustration-01.webp" alt="Descripción de la obra 1" width="800" height="800">
+                <li>
+                    <a href="assets/img/ilustration-01.webp">
+                        <img src="assets/img/ilustration-01.webp" alt="Descripción de la obra 1" width="800" height="800">
+                    </a>
                 </li>
-                <li><img src="assets/img/ilustration-02.webp" alt="Descripción de la obra 2" width="800" height="800">
+                <li>
+                    <a href="assets/img/ilustration-02.webp">
+                        <img src="assets/img/ilustration-02.webp" alt="Descripción de la obra 1" width="800" height="800">
+                    </a>
                 </li>
-                <li><img src="assets/img/ilustration-03.webp" alt="Descripción de la obra 3" width="800" height="800">
+                <li>
+                    <a href="assets/img/ilustration-03.webp">
+                        <img src="assets/img/ilustration-03.webp" alt="Descripción de la obra 1" width="800" height="800">
+                    </a>
                 </li>
             </ul>
         </section>
@@ -65,17 +74,40 @@
         <section id="series">
             <h3>Series</h3>
             <p>Historias y proyectos por episodios.</p>
+            <ul class="tarjetas">
+                <li class="tarjeta">
+                    <img src="assets/img/serie-01.webp" alt="Descripción de la portada" width="1280" height="720">
+                    <h4>B-side</h4>
+                    <p>Adolescentes, misterios y seres de agonía. Cada frecuencia del Walkman desata una anomalía
+                        diferente que deberán enfrentar para sobrevivir.</p>
+                </li>
+            </ul>
         </section>
 
         <section id="videogames">
             <h3>Videojuegos</h3>
             <p>Juegos y prototipos.</p>
+            <ul class="tarjetas">
+                <li class="tarjeta">
+                    <img src="assets/img/game-01.webp" alt="Descripción de la captura" width="1280" height="720">
+                    <h4>Rocket Dinner</h4>
+                    <p>Simulación caótica y Party cooperativo - Prototipo.</p>
+                    <a href="https://vihlu.itch.io/">Ver en Itch.io</a>
+                </li>
+            </ul>
         </section>
     </main>
 
     <footer>
         <p>© <span id="year">2026</span> VIHLU</p>
     </footer>
+
+    <dialog class="visor">
+        <form method="dialog">
+            <button>Cerrar</button>
+        </form>
+        <img src="" alt="">
+    </dialog>
 </body>
 
 </html>
