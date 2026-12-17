@@ -81,11 +81,24 @@ header {
   list-style: none;
 }
 
-.galeria img {
+.galeria img,
+.galeria video {
   display: block;
   width: 100%;
   height: auto;
-  aspect-ratio: 1;
+  aspect-ratio: var(--proporcion, 1);
   object-fit: cover;
   border-radius: 0.5rem;
+}
+
+.galeria-video {
+    --proporcion: 16 / 9;
+}
+
+.galeria video {
+    object-fit: contain;
+}
+
+.galeria-vertical {
+  --proporcion: 2/3;
 }
