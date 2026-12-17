@@ -27,3 +27,33 @@ footer {
 a {
   color: var(--acento);
 }
+
+header{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.enlaces{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 0;
+  list-style: none;
+}
+
+.enlaces a{
+  display: block;
+  padding: 0.6rem 1.2rem;
+  border: 2px solid var(--acento);
+  border-radius:999px;
+  text-decoration: none;
+}
+
+.enlaces a:hover,
+.enlaces a:focus-visible{
+  background: var(--acento);
+  color: var(--fondo);
+}
