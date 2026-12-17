@@ -57,3 +57,16 @@ header{
   background: var(--acento);
   color: var(--fondo);
 }
+
+.destacada{
+  margin: 0;
+  padding: 0 1.5rem;
+  text-align: center;
+}
+
+.destacada img{
+  max-width: 100%;
+  max-height: 70vh;
+  height: auto;
+  border-radius: 0.5rem;
+}
