@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,6 +8,7 @@
     <link rel="stylesheet" href="css/styles.css">
     <script src="js/main.js" defer></script>
 </head>
+
 <body>
     <header>
         <h1>VIHLU</h1>
@@ -16,12 +18,54 @@
         </nav>
     </header>
 
-     <main>
+    <main>
         <h2>Portafolio</h2>
+
+        <nav class="enlaces" aria-label="Categorías del portafolio">
+            <a href="#ilustrations">Ilustración</a>
+            <a href="#Comics">Comics</a>
+            <a href="#animations">Animación</a>
+            <a href="#series">Series</a>
+            <a href="#videogames">Videojuegos</a>
+        </nav>
+
+        <section id="ilustrations">
+            <h3>Ilustración</h3>
+            <p>Dibujos y piezas ilustradas.</p>
+            <ul class="galeria">
+                <li><img src="assets/img/ilustration-01.webp" alt="Descripción de la obra 1" width="800" height="800">
+                </li>
+                <li><img src="assets/img/ilustration-02.webp" alt="Descripción de la obra 2" width="800" height="800">
+                </li>
+                <li><img src="assets/img/ilustration-03.webp" alt="Descripción de la obra 3" width="800" height="800">
+                </li>
+            </ul>
+        </section>
+
+        <section id="comics">
+            <h3>Comics</h3>
+            <p>Historietas y páginas sueltas.</p>
+        </section>
+
+        <section id="animations">
+            <h3>Animación</h3>
+            <p>Cortos, loops y pruebas de movimiento.</p>
+        </section>
+
+        <section id="series">
+            <h3>Series</h3>
+            <p>Historias y proyectos por episodios.</p>
+        </section>
+
+        <section id="videogames">
+            <h3>Videojuegos</h3>
+            <p>Juegos y prototipos.</p>
+        </section>
     </main>
 
-     <footer>
+    <footer>
         <p>© <span id="year">2026</span> VIHLU</p>
     </footer>
 </body>
+
 </html>
